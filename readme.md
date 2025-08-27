@@ -1,5 +1,7 @@
 # 🏗 scaffold-stylus
 
+Challenge: https://challenge-001-nextjs.vercel.app/
+
 <h4 align="center">
   <a href="https://arb-stylus.github.io/scaffold-stylus-docs/">Documentation</a> |
   <a href="https://www.scaffoldstylus.com/">Website</a>
