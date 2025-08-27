@@ -17,7 +17,7 @@ export const wagmiConfig = createConfig({
   connectors: wagmiConnectors(),
   ssr: true,
   client({ chain }) {
-    let rpcFallbacks = [http()];
+    let rpcFallbacks = [http("https://arb1.arbitrum.io/rpc")];
 
     const rpcOverrideUrl = (scaffoldConfig.rpcOverrides as ScaffoldConfig["rpcOverrides"])?.[chain.id];
     if (rpcOverrideUrl) {
