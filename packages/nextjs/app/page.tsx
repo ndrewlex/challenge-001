@@ -11,6 +11,8 @@ import LightBugAntIcon from "~~/icons/LightBugAntIcon";
 
 const Home: NextPage = () => {
   const { address: connectedAddress } = useAccount();
+
+  console.log("CONNECTED ADDRESS", connectedAddress);
   const { resolvedTheme } = useTheme();
   const isDarkMode = resolvedTheme === "dark";
 

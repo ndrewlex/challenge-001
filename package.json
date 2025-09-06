@@ -5,7 +5,8 @@
   "workspaces": {
     "packages": [
       "packages/stylus",
-      "packages/nextjs"
+      "packages/nextjs",
+      "packages/hardhat"
     ]
   },
   "scripts": {
