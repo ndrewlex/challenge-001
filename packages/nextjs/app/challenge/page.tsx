@@ -8,8 +8,9 @@ import { ReadMethod } from "./types/tokens";
 import usePrices from "./hooks/usePrices";
 import useTokenBalances from "./hooks/useTokenBalance";
 import PortfolioQuery from "./components/PortfolioQuery";
+import { NextPage } from "next";
 
-export default function ChallengeComponent() {
+const ChallengePage: NextPage = () => {
   const [walletAddress, setWalletAddress] = useState<`0x${string}` | null>(null);
   const [readMethod, setReadMethod] = useState<ReadMethod>("batched");
 
@@ -172,4 +173,6 @@ export default function ChallengeComponent() {
       </div>
     </div>
   );
-}
+};
+
+export default ChallengePage;

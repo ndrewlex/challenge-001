@@ -5,7 +5,8 @@
   "scripts": {
     "deploy": "hardhat run scripts/deploy.js --network nitro",
     "check-balances": "hardhat run scripts/checkBalances.js --network nitro",
-    "fund-accounts": "hardhat run scripts/fundAccounts.js --network nitro"
+    "fund-accounts": "hardhat run scripts/fundAccounts.js fund --network localhost",
+    "reset-accounts": "hardhat run scripts/fundAccounts.js reset --network localhost"
   },
   "keywords": [
     "hardhat"
